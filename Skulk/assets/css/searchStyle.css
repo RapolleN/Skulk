@@ -1,0 +1,202 @@
+body {
+    display: flex;
+    justify-content: center;
+}
+
+.subtitle {
+    margin: 0 !important; 
+}
+
+main {
+    width: 90%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    padding: 1em;
+    gap: 1em;
+}
+
+div#searchDiv {
+    width: 40%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+}
+
+div#searchDiv button#searchBtn {
+    width: 3em;
+    height: 3em;
+    border-radius: 50%;
+    border: none;
+    background: transparent;
+    background-image: url(../images/profile/search.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 90%;
+    cursor: pointer;
+    scale: 80%;
+    transition: all 0.3s;
+    flex-shrink: 0;
+}
+
+div#searchDiv button#searchBtn:hover {
+    scale: 100%;
+}
+
+div#searchDiv input#search {
+    color: var(--primary-white);
+    width: 100%;
+    flex-grow: 1;
+    height: 2.5em;
+    border-radius: 22px;
+    border: var(--primary-white) solid 1px;
+    background-color: transparent;
+    padding-left: 1em;
+    transition: all 0.3s;
+}
+
+div#searchDiv input#search:hover {
+    scale: 105%;
+}
+
+div#searchDiv input#search::placeholder {
+    color: var(--primary-white);
+}
+
+div#searchDiv input#search:focus {
+    border-color: var(--primary-orange);
+    box-shadow: 0 0 0 3px var(--overshadowed-orange);
+    outline: none;
+}
+
+div#searchDiv input#search::-webkit-search-decoration,
+div#searchDiv input#search::-webkit-search-cancel-button,
+div#searchDiv input#search::-webkit-search-results-button,
+div#searchDiv input#search::-webkit-search-results-decoration {
+  -webkit-appearance: none;
+}
+
+section#filters {
+    width: 95%;
+    height: auto;
+    display: flex;
+    gap: 1.5em;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0.5em 0;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+}
+
+.filter-select {
+    padding: 0.4em 0.8em;
+    border-radius: 8px;
+    background-color: transparent;
+    color: var(--primary-white);
+    border: 1px solid var(--primary-white);
+    cursor: pointer;
+}
+
+.filter-select option {
+    background-color: #121212;
+    color: var(--primary-white);
+}
+
+section#results {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+article.user {
+    display: flex;
+    align-items: center;
+    gap: 1.5em;
+    padding: 1em;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+article.user:hover {
+    transform: translateY(-2px);
+    border-color: var(--primary-orange);
+}
+
+.user-avatar-container {
+    width: 3.5em;
+    height: 3.5em;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.user-avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.user-info h2 {
+    font-size: 1.2rem;
+    margin: 0;
+    color: var(--primary-white);
+}
+
+.user-info p {
+    margin: 0.2em 0 0 0;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.no-results {
+    text-align: center;
+    padding: 2em;
+    color: var(--primary-white);
+}
+
+div#pagination {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    margin-top: 1.5em;
+}
+
+.page-btn, .page-btnNav {
+    background: transparent;
+    border: 1px solid var(--primary-white);
+    color: var(--primary-white);
+    padding: 0.4em 0.8em;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.page-btn.active {
+    font-weight: bold;
+    border-color: var(--primary-orange);
+    color: var(--primary-orange);
+    box-shadow: 0 0 5px var(--overshadowed-orange);
+}
+
+.page-btnNav:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.page-btn:hover:not(.active), .page-btnNav:hover:not(:disabled) {
+    border-color: var(--primary-orange);
+}

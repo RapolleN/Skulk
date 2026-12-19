@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=-- External Links --=-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--=-- Internal Links --=-->
+    <link rel="stylesheet" href="../assets/css/common/commonStyle.css">
+    <link rel="stylesheet" href="../assets/css/common/messageBoxStyle.css">
+    <link rel="stylesheet" href="../assets//css/profileStyle.css">
+
+    <link rel="shortcut icon" href="../assets/images/ico/primary_ico.png" type="image/x-icon">
+
+    <title>Perfil - Skulk</title>
+</head>
+
+<body>
+    <nav><!-- Injected Navigation Bar --></nav>
+
+    <main id="main">
+        <div id="top">
+            <div id="searchDiv">
+                <a href="./search.html"><button id="returnBtn"></button></a>
+                <input type="search" id="search" placeholder="Pesquisar...">
+                <button id="searchBtn"></button>
+            </div>
+            <span>
+                <h1 class="title">Perfil</h1>
+            </span>
+            <span></span>
+        </div>
+        <section id="intro">
+            <div id="imgDiv">
+                <img src="../assets/images/profile/default_profile.svg" alt="Profile Picture" id="userAvatar">
+                <button id="deleteProfilePictureBtn"></button>
+            </div>
+
+            <div id="textDiv">
+                <h2 class="secondary_title" id="userNameTitle">${NOME}</h2>
+                <p class="paragraph" id="userTypeTitle">${userType}</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="userField">
+            <article class="field">
+                <div class="fieldImg">
+                    <img src="../assets/images/profile/name.svg" alt="ico">
+                </div>
+
+                <div class="fieldText">
+                    <h3 class="subtitle">Nome</h3>
+                    <p class="paragraph" id="userName">${NOME}</p>
+                </div>
+            </article>
+
+            <article class="field" id="emailArticle">
+                <div class="fieldImg">
+                    <img src="../assets/images/profile/email.svg" alt="Ico">
+                </div>
+
+                <div class="fieldText">
+                    <h3 class="subtitle">E-mail</h3>
+                    <p class="paragraph" id="userEmail">${email}</p>
+                </div>
+            </article>
+
+            <article class="field">
+                <div class="fieldImg">
+                    <img src="#" alt="ico" id="userTypeImg">
+                </div>
+
+                <div class="fieldText">
+                    <h3 class="subtitle">Tipo de Usuário</h3>
+                    <p class="paragraph" id="userType">${userType}</p>
+                </div>
+            </article>
+
+            <section id="userTypeField"></section>
+        </section>
+
+        <section id="edit">
+            <button>Editar</button>
+        </section>
+    </main>
+
+    <notification-box id="notification-box"></notification-box>
+
+    <script type="module" src="../assets/js/profileScript.js" defer></script>
+</body>
+
+</html>

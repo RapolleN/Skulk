@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=-- External Links --=-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--=-- Internal Links --=-->
+    <link rel="stylesheet" href="../assets/css/common/commonStyle.css">
+    <link rel="stylesheet" href="../assets/css/common/messageBoxStyle.css">
+    <link rel="stylesheet" href="../assets//css/groupStyle.css">
+
+    <link rel="shortcut icon" href="../assets/images/ico/primary_ico.png" type="image/x-icon">
+
+    <title>Grupos - Skulk</title>
+</head>
+
+<body>
+    <nav></nav>
+
+    <main>
+        <menu id="groupMenu">
+            <div id="textDiv">
+                <h1 class="title">Meus Grupos</h1>
+                <input type="search" id="searchInp" class="generalTextInput" placeholder="Pesquisar...">
+            </div>
+            <button class="button" id="optionsBtn"><img src="../assets/images/group/plus.svg" alt="Plus">Criar ou
+                entrar</button>
+        </menu>
+
+        <section id="groupResult">
+            <!-- Groups Results -->
+            <p class="subtitle">Nenhum grupo encontrado.</p>
+        </section>
+    </main>
+
+
+    <section id="groupPanel">
+        <!--* OPTION *-->
+        <article id="option">
+            <button id="enterButtonOption" class="">Entrar</button>
+            <button id="createButtonOption" class="">Criar</button>
+        </article>
+
+        <!--* ENTER DIALOG *-->
+        <article id="enterDialog">
+            <h2 class="subtitle">Código da sala</h2>
+
+            <div>
+                <input type="text" class="codeInp" id="codeInp1" pattern="[a-zA-Z0-9]*" maxlength="1" value>
+                <input type="text" class="codeInp" id="codeInp2" pattern="[a-zA-Z0-9]*" maxlength="1" value>
+                <input type="text" class="codeInp" id="codeInp3" pattern="[a-zA-Z0-9]*" maxlength="1" value>
+                <input type="text" class="codeInp" id="codeInp4" pattern="[a-zA-Z0-9]*" maxlength="1" value>
+                <input type="text" class="codeInp" id="codeInp5" pattern="[a-zA-Z0-9]*" maxlength="1" value>
+                <input type="text" class="codeInp" id="codeInp6" pattern="[a-zA-Z0-9]*" maxlength="1" value>
+                <input type="text" class="codeInp" id="codeInp7" pattern="[a-zA-Z0-9]*" maxlength="1" value>
+                <input type="text" class="codeInp" id="codeInp8" pattern="[a-zA-Z0-9]*" maxlength="1" value>
+            </div>
+
+            <button class="button" id="joinBtn">Entrar na sala</button>
+        </article>
+        <!--* GROUP CREATE *-->
+        <article id="createDialog">
+            <div>
+                <label for="tccName" class="inputLabel">Nome do TCC</label>
+                <input type="text" id="nameTccInp" class="generalTextInput" placeholder="Nome do projeto ou grupo.">
+            </div>
+
+            <div>
+                <label for="theme" class="inputLabel">Tema do Projeto</label>
+                <input type="text" id="themeInp" class="generalTextInput" placeholder="Ex. Saúde ou TI.">
+            </div>
+
+            <div>
+                <label for="summary" class="inputLabel">Resumo ou breve descrição do projeto</label>
+                <input type="text" id="summaryInp" class="generalTextInput" placeholder="Descrição breve do Projeto...">
+            </div>
+
+            <div>
+                <label for="formationDate" class="inputLabel">Data de Finalização</label>
+                <input type="date" id="formationInp">
+            </div>
+            <button class="button" id="createGroupBtn">Criar</button>
+        </article>
+
+        <button id="exitBtn"></button>
+    </section>
+
+    <notification-box id="notification-box"></notification-box>
+
+    <script type="module" src="../assets/js/groupScript.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,313 @@
+body {
+    min-width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    width: 90vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 1em;
+}
+
+#ico {
+    height: 10em;
+}
+
+.title {
+    font-size: 2rem !important;
+}
+
+main nav#nav {
+    width: 60%;
+    height: auto;
+    background-color: var(--bg-deep-navy-blue);
+    border-radius: 22px;
+    padding: 1em;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    flex-direction: row;
+    gap: 2em;
+}
+
+.nav_div {
+    height: auto;
+    width: 6em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.nav_button>* {
+    cursor: pointer;
+}
+
+.not_actived {
+    background-color: var(--primary-gray);
+    height: 1em;
+    width: 1em;
+    border-radius: 50%;
+}
+
+.subtitle {
+    margin-top: 0.5rem !important;
+}
+
+.nav_button {
+    height: 5em;
+    width: 5em;
+    background-color: transparent;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: none;
+    cursor: pointer;
+}
+
+#create_button {
+    background-image: url(../admin/img/create.svg);
+}
+
+/**************************************/
+/**        OPTION CONFIG FORM        **/
+/**************************************/
+
+form {
+    min-height: 6vh;
+    width: 80%;
+    background-color: var(--bg-deep-navy-blue);
+    border-radius: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 2em;
+}
+
+/* -=- Form Classes -=- */
+/*
+ # formSection = <section>
+ # inputDiv = <div>
+ # contentTitle = <h2>
+ # inputLabel = <label>
+ # generalTextInput = <input>
+ # divisor = <hr>
+*/
+section.formSection {
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+section.formSection div.inputDiv {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+
+h2.contentTitle {
+    font-style: normal;
+    color: white;
+    font-size: 1.5rem;
+}
+
+div.toggleDiv {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+}
+
+label.inputLabel {
+    text-align: left;
+    font-style: normal;
+    color: var(--primary-text-color);
+    font-size: 1.4rem;
+}
+
+input.generalTextInput {
+    margin: 0.4em;
+    width: 100%;
+    padding: 6px 8px;
+    font-size: 1rem;
+    color: var(--primary-white);
+    background-color: var(--overshadowed-light-gray);
+    border: 2px solid var(--overshadowed-light-gray);
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+input.generalTextInput:hover {
+    border: 2px solid var(--primary-white);
+}
+
+input.generalTextInput:focus {
+    background-color: var(--overshadowed-blue);
+    color: var(--primary-text-color);
+    border-color: var(--primary-orange);
+    box-shadow: 0 0 0 4px var(--overshadowed-orange);
+}
+
+select.selectInput {
+    margin: 0.4em;
+    width: 100%;
+    padding: 6px 36px 6px 8px;
+    font-size: 1rem;
+    color: var(--primary-white);
+    background-color: var(--overshadowed-light-gray);
+    border: 2px solid var(--overshadowed-light-gray);
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+div.toggleDiv>select.selectInput {
+    width: 10em;
+    padding: 3px 18px 3px 4px;
+    margin-left: 1em;
+    font-size: 0.7rem;
+    color: var(--primary-white);
+    background-color: var(--overshadowed-light-gray);
+    border: 2px solid var(--overshadowed-light-gray);
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+select.selectInput:hover {
+    border: 2px solid var(--primary-white);
+}
+
+select.selectInput:focus {
+    background-color: var(--overshadowed-blue);
+    color: var(--primary-text-color);
+    border-color: var(--primary-orange);
+    box-shadow: 0 0 0 4px var(--overshadowed-orange);
+
+}
+
+select.selectInput option.option {
+    background-color: var(--overshadowed-light-gray);
+    color: var(--primary-white);
+    padding: 8px;
+}
+
+select.selectInput:invalid {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+hr.divisor {
+    width: 90%;
+    color: var(--primary-gray);
+}
+
+article#userTypeArticle {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 2em;
+}
+
+button.formBtn {
+    background-color: var(--secondary-orange);
+    height: 3em;
+    width: 10em;
+    color: var(--primary-white);
+    border-radius: 22px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s linear;
+}
+
+button.formBtn:hover {
+    background-color: var(--primary-orange);
+}
+
+button.disable {
+    background-color: var(--primary-gray);
+    cursor: not-allowed;
+}
+
+button.disable:hover {
+    background-color: var(--primary-gray);
+}
+
+/**************************************/
+/**      RESULT SECTION CARDS        **/
+/**************************************/
+
+#resultSection {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    margin-top: 1em;
+}
+
+.responseCard {
+    width: calc(50% - 0.5em);
+    background-color: var(--bg-deep-navy-blue);
+    border-radius: 12px;
+    padding: 1em;
+    box-sizing: border-box;
+    border-left: 6px solid var(--primary-gray);
+    min-width: 0;
+}
+
+.responseCard.success {
+    border-left-color: var(--success-green);
+}
+
+.responseCard.error {
+    border-left-color: var(--internal-error-red);
+}
+
+.responseCardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+    color: var(--primary-white);
+}
+
+.responseCardBody {
+    margin: 0;
+    padding: 0.8em;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    color: #e0e0e0;
+    font-family: monospace;
+    white-space: pre;
+    word-break: normal;
+    overflow-x: auto;
+    overflow-y: auto;
+    max-height: 200px;
+}

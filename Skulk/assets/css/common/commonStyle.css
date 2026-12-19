@@ -1,0 +1,106 @@
+:root {
+    /* * -=- Colors -=- * */
+    --primary-orange: #FF6933;
+    --secondary-orange: #b1370b;
+    --third-orange: #ff6600;
+    --primary-text-color: #E4E0DB;
+    --secondary-text-color: #212121;
+    --primary-white: #d9d9d9;
+    --nav-link-color-gray: #AC9E91;
+    --primary-gray: #837e7b;
+    --secondary-gray: #c3bab3;
+
+    /* * -=- Notification Colors -=- * */
+    --warning-yellow: #FFC107;
+    --internal-error-red: #DC3545;
+    --error-orange: #E65100;
+    --info-blue: #0D6EFD;
+    --success-green: #198754;
+
+    /* * -=- Background Colors (bg) -=- * */
+    --bg-dark-blue: #000104d9;
+    --bg-midnight-blue: #010d31;
+    --bg-dark-midnight-blue: #080c16;
+    --bg-strong-abyssal-blue: #112048;
+    --bg-light-abyssal-blue: #0d1427;
+    --bg-medium-abyssal-blue: #10182e;
+    --bg-abyssal-blue: #0f1524;
+    --bg-strong-navy-blue: #273353;
+    --bg-light-navy-blue: #1a2237;
+    --bg-deep-navy-blue: #161c2d;
+    --bg-space-blue: #1D2144;
+    --bg-dark-petroleum-blue: #101431;
+    /* - Footer Background - */
+    --bg-gunmetal-blue: #1A1F2C;
+
+    /* * -=- Variants -=- * */
+    --overshadowed-light-gray: #d9d9d923;
+    --overshadowed-orange: #ff69334d;
+    --overshadowed-blue: #161c2dc7;
+    --overshadowed-light-blue: #212b47c7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box !important;
+    font-family: "Montserrat", sans-serif;
+}
+
+::selection {
+    color: var(--primary-orange);
+    background-color: var(--overshadowed-orange);
+}
+
+::-moz-selection {
+    color: var(--primary-orange);
+    background-color: var(--overshadowed-orange);
+}
+
+.title {
+    font-style: normal;
+    color: var(--primary-white);
+    font-size: 3rem;
+}
+
+.subtitle {
+    font-style: normal;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    width: 80%;
+    color: var(--primary-text-color);
+}
+
+.skulk {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: bold;
+    font-style: normal;
+    background-image: linear-gradient(to right in oklab, var(--primary-orange), var(--secondary-orange));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-size: 2.15rem;
+}
+
+.paragraph {
+    text-align: left;
+    font-style: normal;
+    color: var(--primary-text-color);
+    font-size: 1.2rem;
+}
+
+.secondary_title {
+    font-style: normal;
+    color: var(--primary-white);
+    font-size: 1.5rem;
+}
+
+.terciary_title {
+    font-style: normal;
+    color: var(--secondary-gray);
+    font: 1.3rem;
+}
+
+body {
+    background-color: var(--bg-space-blue);
+}

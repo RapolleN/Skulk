@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=-- External Links --=-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--=-- Internal Links --=-->
+    <link rel="stylesheet" href="../assets/css/common/commonStyle.css">
+    <link rel="stylesheet" href="../assets/css/calendarStyle.css">
+
+    <link rel="shortcut icon" href="../assets/images/ico/primary_ico.png" type="image/x-icon">
+
+    <title>Calendário - Skulk</title>
+</head>
+
+<body>
+    <nav></nav>
+
+    <main>
+        <div id="upperDiv">
+            <div class="header-text">
+                <h1 class="title">Calendário</h1>
+                <p class="subtitle">Suas datas pessoais junto com as datas dos grupos que você participa.</p>
+            </div>
+
+            <section class="filters" id="filtersContainer"></section>
+        </div>
+
+        <div id="lowerDiv">
+            <section class="calendar">
+                <div class="month">
+                    <button class="nav-arrow" id="prevMonth">&lsaquo;</button>
+                    <h2 id="monthTitle">Novembro 2026</h2>
+                    <button class="nav-arrow" id="nextMonth">&rsaquo;</button>
+                </div>
+
+                <div class="weekdays">
+                    <div>Dom</div>
+                    <div>Seg</div>
+                    <div>Ter</div>
+                    <div>Qua</div>
+                    <div>Qui</div>
+                    <div>Sex</div>
+                    <div>Sáb</div>
+                </div>
+
+                <div class="days" id="daysContainer"></div>
+            </section>
+
+            <aside>
+                <h3>Data selecionada</h3>
+                <div id="eventsList"></div>
+
+                <hr>
+
+                <input type="text" id="newEventTitle" placeholder="Nova data (ex.: Entrega)">
+                <input type="text" id="newEventDescription" placeholder="Descrição (opcional)">
+                <select name="dateTags" id="newEventTag">
+                    <option value="personal">Pessoal</option>
+                </select>
+                <button id="addEventBtn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" aria-hidden="true">
+                        <path d="M12 5v14M5 12h14" />
+                    </svg>
+                    Adicionar
+                </button>
+                <p id="addStatus" class="events-empty"></p>
+            </aside>
+        </div>
+    </main>
+
+    <notification-box id="notification-box"></notification-box>
+
+    <script type="module" src="../assets/js/calenderScript.js"></script>
+</body>
+
+</html>

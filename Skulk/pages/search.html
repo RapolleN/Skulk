@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=-- External Links --=-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--=-- Internal Links --=-->
+    <link rel="stylesheet" href="../assets/css/common/commonStyle.css">
+    <link rel="stylesheet" href="../assets/css/common/messageBoxStyle.css">
+    <link rel="stylesheet" href="../assets/css/searchStyle.css">
+
+    <link rel="shortcut icon" href="../assets/images/ico/primary_ico.png" type="image/x-icon">
+
+    <title>Pesquisa - Skulk</title>
+</head>
+
+<body>
+    <nav></nav>
+
+    <main id="main">
+        <div id="searchDiv">
+            <input type="search" id="search" placeholder="Pesquisar...">
+            <button id="searchBtn"></button>
+        </div>
+
+        <section id="filters">
+            <div class="filter-group">
+                <label for="userTypeFilter" class="subtitle">Tipo de Usuário:</label>
+                <select id="userTypeFilter" class="filter-select">
+                    <option value="">Todos</option>
+                    <option value="STUDENT">Estudante</option>
+                    <option value="TEACHER">Professor</option>
+                    <option value="INSTITUTE">Instituição</option>
+                </select>
+            </div>
+        </section>
+
+        <section id="results"></section>
+
+        <div id="pagination"></div>
+    </main>
+
+    <notification-box id="notification-box"></notification-box>
+
+    <script type="module" src="../assets/js/searchScript.js" defer></script>
+</body>
+
+</html>

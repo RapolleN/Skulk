@@ -1,0 +1,413 @@
+/** Internal Root **/
+:root {
+    --morning-blue: #A4C3D2;
+    --afternoon-orange: #833827;
+    --afternoon-blue: #0077B6;
+    --night-blue: #0A192F;
+}
+
+/** --=-- Internal Classes --=-- **/
+/* -=- Nav Button (Return and Continue) Classes -=- */
+.nav_button {
+    width: 20%;
+    height: 85%;
+    margin: 0.5em;
+    border-radius: 22px;
+    border: none;
+    font-size: 1rem;
+    background-color: var(--secondary-orange);
+    color: #ffffff;
+    transition: all 0.1s linear;
+}
+
+.nav_button:hover {
+    background-color: var(--third-orange);
+    cursor: pointer;
+}
+
+.nav_button_disabled {
+    background-color: var(--overshadowed-light-gray);
+    color: var(--primary-gray);
+}
+
+.nav_button_disabled:hover {
+    background-color: var(--overshadowed-light-gray);
+    cursor: not-allowed;
+}
+
+.nav_button_finish {
+    font-size: 1.1rem;
+    background-color: var(--third-orange);
+}
+
+.nav_button_finish:hover {
+    background-color: var(--primary-orange);
+    font-weight: bold;
+}
+
+/* -=- Input Classes -=- */
+.general_text_input {
+    width: 100%;
+    height: 3em;
+    background-color: var(--bg-deep-navy-blue);
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    color: var(--primary-text-color);
+    margin-bottom: 1rem;
+    padding-left: 1rem;
+    transition: all 0.3s ease;
+}
+
+/* -=- Card Classes -=- */
+.card {
+    width: 30%;
+    height: 50%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 1rem;
+    border: 3px solid var(--primary-gray);
+    border-radius: 22px;
+    transition: all 0.2s linear;
+    background-color: var(--overshadowed-light-gray);
+}
+
+.card label.secondary_title {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.card:hover {
+    scale: 1.05;
+    border: 2px solid var(--primary-orange);
+    box-shadow: 0px 0 10px var(--primary-orange);
+    cursor: pointer;
+}
+
+.card:hover label.secondary_title {
+    color: var(--primary-orange) !important;
+}
+
+/* Image change */
+.card_image {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 5rem;
+}
+
+#student {
+    background-image: url(../../images/register_ico/student.svg);
+}
+
+#institute {
+    background-image: url(../../images/register_ico/institute.svg);
+}
+
+#teacher {
+    background-image: url(../../images/register_ico/teacher.svg);
+}
+
+#student:hover {
+    background-image: url(../../images/register_ico/student_hover.svg) !important;
+}
+
+#institute:hover {
+    background-image: url(../../images/register_ico/institute_hover.svg) !important;
+}
+
+#teacher:hover {
+    background-image: url(../../images/register_ico/teacher_hover.svg) !important;
+}
+
+.card_select {
+    scale: 1.05;
+    border: 2px solid var(--secondary-orange);
+    box-shadow: 0px 0 10px var(--secondary-orange);
+    cursor: pointer;
+}
+
+/* Period Input */
+.period {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    padding: 0.5em;
+    cursor: pointer;
+    background-color: var(--bg-deep-navy-blue);
+    border: 2px solid var(--overshadowed-light-gray);
+    border-radius: 11px;
+    transition: all 0.2s linear;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 3em;
+}
+
+.period:hover {
+    border-radius: 22px;
+    background-color: var(--overshadowed-light-gray);
+}
+
+#morning {
+    background-image: url(/assets/images/register_ico/sun_off.svg);
+}
+
+#morning:hover {
+    background-image: url(/assets/images/register_ico/morning_sun.svg);
+    background-size: 4em;
+    background-color: var(--morning-blue);
+}
+
+#afternoon {
+    background-image: url(/assets/images/register_ico/cloud_off.svg);
+}
+
+#afternoon:hover {
+    background-image: url(/assets/images/register_ico/cloud.svg);
+    background-size: 4em;
+    background-color: var(--afternoon-orange);
+}
+
+#full_time {
+    background-image: url(/assets/images/register_ico/full_time_sun_off.svg);
+}
+
+#full_time:hover {
+    background-image: url(/assets/images/register_ico/full_time_sun.svg);
+    background-size: 4em;
+    background-color: var(--afternoon-blue);
+}
+
+#night {
+    background-image: url(/assets/images/register_ico/moon_off.svg);
+}
+
+#night:hover {
+    background-image: url(/assets/images/register_ico/moon.svg);
+    background-size: 4em;
+    background-color: var(--night-blue);
+}
+
+/** --=-- Principal Style --=-- **/
+body {
+    width: 100vw;
+    height: 100vh;
+}
+
+main {
+    width: 100%;
+    height: 98%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 1em;
+    gap: 0.6em;
+}
+
+a {
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--primary-orange);
+    transition: all 0.3s linear;
+}
+
+a:hover {
+    border-bottom: 2px solid var(--primary-orange);
+}
+
+#ico {
+    height: 6em;
+    width: auto;
+}
+
+h1.title {
+    font-size: 2.3rem;
+}
+
+label.secondary_title {
+    font-size: 1.2rem;
+    margin-bottom: 0.7rem;
+}
+
+form {
+    background-color: var(--bg-abyssal-blue);
+    width: 50%;
+    height: 80%;
+    border-radius: 22px;
+    padding: 2em;
+    padding-bottom: 0.5em;
+}
+
+section {
+    width: 100%;
+    height: 90%;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+section,
+article {
+    display: none;
+}
+
+form div {
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+input:focus {
+    outline: 2px solid var(--primary-orange);
+    box-shadow: 0px 0 10px var(--primary-orange);
+}
+
+#account_type_section article {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 2em;
+}
+
+#account_type_section article label.secondary_title {
+    color: var(--primary-gray);
+}
+
+#specific_section article {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-position-y: 103.5%;
+    background-size: 10rem;
+}
+
+#student_article .period-row {
+    margin-top: 0.5em;
+    width: 100%;
+    height: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+/* Autocomplete */
+.institute-autocomplete {
+    position: relative;
+    width: 100%;
+    height: auto !important;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin: 0;
+    justify-content: flex-start;
+}
+
+.suggestions-box {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    text-align: left !important;
+    display: block;
+    height: auto !important;
+    min-height: 2.5rem;
+    max-height: 12rem;
+
+    overflow-y: auto;
+    background-color: var(--bg-deep-navy-blue);
+    border: 1px solid var(--primary-orange);
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.suggestion-item {
+    padding: 0.75rem 1rem;
+    color: var(--primary-text-color);
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.suggestion-item:hover {
+    background-color: var(--overshadowed-light-gray);
+    color: var(--primary-orange);
+}
+
+/* -=- Media Queries -=- */
+@media (max-width: 1275px) {
+    form {
+        width: 70%;
+    }
+}
+
+@media (max-width: 768px) {
+    form {
+        width: 95%;
+    }
+}
+
+@media (max-width: 480px) {
+    form {
+        width: 95%;
+    }
+
+    article#cards {
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    .card {
+        width: 100%;
+        height: 25%;
+        justify-content: center;
+    }
+
+    .card label {
+        font-size: 1.25rem !important;
+        margin-left: 4em !important;
+    }
+
+    .card_image {
+        background-size: 4rem !important;
+        background-position-x: 1.5rem !important;
+    }
+
+    .nav_button {
+        width: 38%;
+        height: 60%;
+    }
+
+    article#student_article .period-row {
+        flex-direction: column;
+        gap: 1em;
+        height: 50%;
+    }
+
+    .period {
+        width: 50%;
+        height: 4em;
+        background-size: 2em;
+        background-position-y: 1.7em;
+    }
+
+    .period:hover {
+        background-size: 2em !important;
+        background-position-y: 1.5em;
+    }
+}

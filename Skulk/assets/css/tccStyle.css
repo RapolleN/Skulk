@@ -1,0 +1,952 @@
+:root {
+    /* Color */
+    --red: #DC3545;
+    --green: #198754;
+    --gray: #837e7b;
+    --white: #d9d9d9;
+
+    /* Darkness Color */
+    --dark-red: #50070e5d;
+    --dark-green: #0c442a60;
+    --dark-gray: #35333260;
+    --dark-white: #a5a5a559;
+}
+
+.subtitle {
+    margin: 0 !important;
+}
+
+.groupNotFound {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3em;
+}
+
+.groupNotFound div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.groupNotFound button {
+    width: 12em;
+    height: 3em;
+    font-size: 1.1rem;
+    color: var(--primary-white);
+    border-radius: 22px;
+    border: none;
+    background-color: var(--primary-orange);
+    cursor: pointer;
+    transition: all 0.2s linear;
+}
+
+.groupNotFound button:hover {
+    background-color: var(--secondary-orange);
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2em 0;
+    gap: 1.4em;
+}
+
+/** HEADER **/
+header {
+    width: 65%;
+    height: 10em;
+    padding: 1em 2em;
+    border-radius: 22px;
+    border: 2px solid var(--overshadowed-light-gray);
+    background-color: var(--overshadowed-blue);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#leftSideHeader {
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    gap: 2em;
+    padding: 1em 2em;
+}
+
+#rightSideHeader {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: end;
+    align-items: start;
+    padding: 1em 2em;
+    gap: 1em;
+}
+
+#leftSideHeader img#picture {
+    height: 5em;
+    width: 5em;
+    border-radius: 50%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#leftSideHeader article {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    gap: 2em;
+}
+
+#leftSideHeader article div {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: start;
+    align-items: center;
+    gap: 1em;
+}
+
+#leftSideHeader article div span {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: start;
+    align-items: end;
+    gap: 0.3em;
+}
+
+#leftSideHeader article div span img {
+    height: 1.5em;
+    width: auto;
+}
+
+#rightSideHeader #editOptions {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-self: flex-start;
+    width: 100%;
+    height: auto;
+    gap: 0.5em;
+}
+
+#rightSideHeader #editOptions button {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 6rem;
+    height: 3rem;
+    cursor: pointer;
+    transition: all 0.3s linear;
+    border-radius: 14px;
+    display: none;
+}
+
+#rightSideHeader #deleteGroup {
+    width: auto;
+}
+
+#rightSideHeader #deleteGroup button {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 6rem;
+    height: 3rem;
+    cursor: pointer;
+    transition: all 0.3s linear;
+    border-radius: 14px;
+    display: none;
+}
+
+#editBtn {
+    color: var(--white);
+    background-color: transparent;
+    border: none;
+}
+
+#saveBtn {
+    color: var(--green);
+    background-color: transparent;
+    border: none;
+}
+
+#cancelBtn {
+    color: var(--gray);
+    background-color: transparent;
+    border: none;
+}
+
+#deleteBtn {
+    color: var(--red);
+    font-weight: bold;
+    background-color: transparent;
+    border: 2px solid var(--red);
+}
+
+#editBtn:hover {
+    background-color: var(--dark-white);
+    font-weight: bold;
+}
+
+#saveBtn:hover {
+    background-color: var(--dark-green);
+    font-weight: bold;
+}
+
+#cancelBtn:hover {
+    background-color: var(--dark-gray);
+    font-weight: bold;
+}
+
+#deleteBtn:hover {
+    background-color: var(--dark-red);
+}
+
+/** FIRST BLOCK **/
+#firstBlock {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10em;
+    align-items: center;
+}
+
+#firstBlock section {
+    width: 30%;
+    height: 8em;
+    padding: 1em 2em;
+    border-radius: 22px;
+    border: 2px solid var(--overshadowed-light-gray);
+    background-color: var(--overshadowed-blue);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#firstBlock section span {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    gap: 0.5em;
+}
+
+#firstBlock section span h2 {
+    width: 80%;
+    height: auto;
+}
+
+#firstBlock section span img {
+    width: 2.1em;
+    height: 2.1em;
+}
+
+#firstBlock section#optionsSec article {
+    width: 100%;
+    height: 3em;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+section#optionsSec article button {
+    width: auto;
+    height: auto;
+    padding: 0.5em 1em;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    gap: 0.5em;
+    background-color: var(--bg-light-abyssal-blue);
+    color: var(--primary-white);
+    border-radius: 10px;
+    border: 1px solid var(--primary-white);
+    cursor: pointer;
+    transition: all 0.3s linear;
+}
+
+section#optionsSec article button:hover {
+    background-color: var(--primary-orange);
+    font-weight: bold;
+    border: none;
+}
+
+section#codeSec p {
+    width: 70%;
+    height: auto;
+    padding: 0.5em 1em;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1em;
+    background-color: transparent;
+    color: var(--primary-white);
+    border-radius: 10px;
+    border: 2px dashed var(--overshadowed-light-gray);
+    transition: all 0.3s linear;
+}
+
+section#codeSec p:hover {
+    border-color: var(--primary-orange);
+    background-color: var(--bg-light-abyssal-blue);
+}
+
+section#codeSec p button {
+    height: 1.5em;
+    width: 1.5em;
+    background-color: transparent;
+    background-image: url(../images/tcc/copy.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+    border: none;
+}
+
+/** SECOND BLOCK **/
+#secondBlock {
+    margin-top: 1em;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 2em;
+}
+
+#secondBlock section {
+    width: 45%;
+    height: auto;
+    padding: 1em 2em;
+    border-radius: 22px;
+    border: 2px solid var(--overshadowed-light-gray);
+    background-color: var(--overshadowed-blue);
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 1em;
+}
+
+#secondBlock section span {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    gap: 0.5em;
+}
+
+#secondBlock section span h2 {
+    width: 80%;
+    height: auto;
+}
+
+#secondBlock section span img {
+    width: 2.1em;
+    height: 2.1em;
+}
+
+#secondBlock section article.addField {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    gap: 0.5em;
+}
+
+article.addField input {
+    margin: 0.4em;
+    width: 100%;
+    padding: 6px 8px;
+    font-size: 1rem;
+    color: var(--primary-white);
+    background-color: var(--overshadowed-light-gray);
+    border: 2px solid var(--overshadowed-light-gray);
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+article.addField input:hover {
+    border: 2px solid var(--primary-white);
+}
+
+article.addField input:focus {
+    background-color: var(--overshadowed-blue);
+    color: var(--primary-text-color);
+    border-color: var(--primary-orange);
+    box-shadow: 0 0 0 4px var(--overshadowed-orange);
+}
+
+article.addField button {
+    width: 0.5em;
+    height: 0.5em;
+    padding: 1.2em;
+    background-color: var(--primary-orange);
+    background-image: url(../images/tcc/add.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s linear;
+}
+
+article.addField button:hover {
+    background-color: var(--secondary-orange);
+}
+
+#taskField {
+    width: 100%;
+    height: auto;
+    pad: 1em;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 0.5em;
+}
+
+.task {
+    width: 100%;
+    min-height: 3.5em;
+    height: auto;
+    padding: 0px 16px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.2s linear;
+    cursor: pointer;
+    border-radius: 12px;
+    border: none;
+}
+
+.task:hover {
+    background-color: var(--bg-light-abyssal-blue);
+}
+
+.task input[type="checkbox"] {
+    all: unset;
+    cursor: pointer;
+    height: 1em;
+    width: 1em;
+    transition: all 0.2s linear;
+    background-color: transparent;
+    background-image: none;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 2px solid var(--primary-orange);
+    border-radius: 50%;
+}
+
+.task input:checked {
+    background-color: var(--primary-orange);
+    background-image: url(../images/tcc/check.svg);
+}
+
+.task label {
+    cursor: text;
+    color: var(--primary-white);
+}
+
+.task button {
+    width: 2.5em;
+    height: 2.5em;
+    padding: 1em;
+    background-color: transparent;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 1.5em;
+    cursor: pointer;
+    border: none;
+    border-radius: 50%;
+    display: none;
+    transition: all 0.3s linear;
+}
+
+.task button.modifyTaskBtn {
+    background-image: url(../images/tcc/edit.svg);
+}
+
+.task button.deleteTaskBtn {
+    background-image: url(../images/tcc/delete.svg);
+}
+
+.task:hover button {
+    display: block;
+}
+
+.task button.deleteTaskBtn:hover {
+    background-color: var(--dark-red);
+}
+
+.task button.modifyTaskBtn:hover {
+    background-color: var(--dark-white);
+}
+
+.taskTextEditInp {
+    margin: 0.4em;
+    width: 100%;
+    padding: 6px 8px;
+    font-size: 1rem;
+    color: var(--primary-white);
+    background-color: var(--overshadowed-light-gray);
+    border: 2px solid var(--overshadowed-light-gray);
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.taskTextEditInp:hover {
+    border: 2px solid var(--primary-white);
+}
+
+.taskTextEditInp:focus {
+    background-color: var(--overshadowed-blue);
+    color: var(--primary-text-color);
+    border-color: var(--primary-orange);
+    box-shadow: 0 0 0 4px var(--overshadowed-orange);
+}
+
+/** MESSAGE BOARD **/
+#messages {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: starts;
+    gap: 1em;
+}
+
+.messageBoard {
+    --min-width: 6rem;
+    --min-height: calc(var(--min-width) + 2rem);
+    min-width: var(--min-width);
+    min-height: var(--min-height);
+    width: auto;
+    height: auto;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    gap: 0.8em;
+}
+
+.messageBoard p {
+    text-align: start;
+    color: #000000;
+    font-size: 1rem;
+}
+
+.messageBoard span p {
+    font-size: 0.8rem;
+}
+
+.messageBoard button {
+    width: 2em;
+    height: 2em;
+    padding: 1em;
+    background-color: transparent;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 1.5em;
+    cursor: pointer;
+    border: none;
+    border-radius: 50%;
+    visibility: hidden;
+    transition: all 0.3s linear;
+    position: relative;
+    bottom: calc(var(--min-height) - 3rem);
+}
+
+.messageBoard button.deleteMessageBoardBtn {
+    background-image: url(../images/tcc/delete.svg);
+}
+
+.messageBoard button.changeColorMessageBoardBtn {
+    background-image: url(../images/tcc/pallet.svg);
+}
+
+.messageBoard:hover button {
+    visibility: visible;
+}
+
+.messageBoard button.deleteMessageBoardBtn:hover {
+    background-color: var(--dark-red);
+}
+
+.messageBoard button.changeColorMessageBoardBtn:hover {
+    background-color: var(--dark-gray);
+}
+
+section#colorSec {
+    height: 10%;
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    background-color: var(--bg-midnight-blue);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 14px;
+    border: none;
+    visibility: hidden;
+}
+
+.colors {
+    width: 3em;
+    height: 3em;
+    border-radius: 50%;
+    background-color: pink;
+    cursor: pointer;
+}
+
+#YELLOW {
+    background-color: #dcc335;
+}
+
+#BLUE {
+    background-color: #35addc;
+}
+
+#RED {
+    background-color: #d14646;
+}
+
+#GREEN {
+    background-color: #48c04e;
+}
+
+#PINK {
+    background-color: #eb89de;
+}
+
+#WHITE {
+    background-color: #f1f1f1;
+}
+
+#ORANGE {
+    background-color: #f7ac58;
+}
+
+/** MEMBER **/
+#memberSec {
+    width: 90%;
+    height: auto;
+    padding: 1em 2em;
+    border-radius: 22px;
+    border: 2px solid var(--overshadowed-light-gray);
+    background-color: var(--overshadowed-blue);
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 1em;
+}
+
+#memberSec article {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 1em;
+}
+
+#memberSec article span {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    gap: 0.5em;
+}
+
+#memberSec article span h2 {
+    width: 80%;
+    height: auto;
+}
+
+#memberSec article span img {
+    width: 2.1em;
+    height: 2.1em;
+}
+
+#members {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.usr {
+    width: 100%;
+    height: auto;
+    padding: 0.8em 1em;
+    border-radius: 11px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--overshadowed-light-blue);
+    transition: all 0.3s linear;
+}
+
+.usr:hover {
+    background-color: var(--bg-light-abyssal-blue);
+}
+
+.usr .usrProfile {
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.usrProfile img {
+    height: 2em;
+    border-radius: 50%;
+}
+
+.usr .usrAction {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+    gap: 1em;
+}
+
+.usrAction .leaderTag {
+    width: 20%;
+    height: auto;
+    padding: 1em 1em;
+    border-radius: 22px;
+    background-color: var(--bg-light-abyssal-blue);
+    background-image: url(../images/tcc/leader-gray.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 1.5em;
+}
+
+.usrAction button {
+    width: 2em;
+    height: 2em;
+    padding: 1em;
+    background-color: transparent;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 1.5em;
+    cursor: pointer;
+    border: none;
+    border-radius: 50%;
+    transition: all 0.3s linear;
+    position: relative;
+    bottom: calc(var(--min-height) - 3rem);
+}
+
+.usrAction .chatBtn {
+    background-image: url(../images/tcc/chat.svg);
+}
+
+.usrAction .removeBtn {
+    background-image: url(../images/tcc/delete.svg);
+}
+
+@media (max-width: 1275px) {
+        header {
+            width: 90%;
+            height: auto;
+            flex-direction: column;
+            gap: 1.5em;
+        }
+
+        #leftSideHeader,
+        #rightSideHeader {
+            width: 100%;
+            padding: 0;
+        }
+
+        #rightSideHeader {
+            justify-content: flex-start;
+            flex-direction: row;
+        }
+
+        #rightSideHeader #editOptions {
+            justify-content: flex-start;
+        }
+
+        #firstBlock {
+            width: 90%;
+            gap: 2em;
+        }
+
+        #firstBlock section {
+            width: 50%;
+        }
+
+        #secondBlock {
+            width: 90%;
+            flex-direction: column;
+        }
+
+        #secondBlock section {
+            width: 100%;
+        }
+
+        section#colorSec {
+            width: 60%;
+        }
+    }
+
+
+@media (max-width: 768px) {
+main {
+        padding: 1em 0;
+    }
+
+    header {
+        width: 95%;
+        padding: 1em;
+    }
+
+    #leftSideHeader {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    #leftSideHeader article {
+        align-items: center;
+    }
+
+    #leftSideHeader article div {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #firstBlock {
+        width: 95%;
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    #firstBlock section {
+        width: 100%;
+        height: auto;
+    }
+
+    #firstBlock section#optionsSec article {
+        flex-wrap: wrap;
+        gap: 0.5em;
+    }
+
+    #secondBlock {
+        width: 95%;
+    }
+
+    #secondBlock section {
+        padding: 1em;
+    }
+
+    #messages {
+        flex-wrap: wrap;
+    }
+
+    #memberSec {
+        width: 95%;
+        padding: 1em;
+    }
+
+    .usr {
+        flex-direction: column;
+        gap: 0.8em;
+        align-items: flex-start;
+    }
+
+    .usr .usrProfile,
+    .usr .usrAction {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    section#colorSec {
+        width: 90%;
+        flex-wrap: wrap;
+        padding: 1em;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    #rightSideHeader #editOptions button,
+        #rightSideHeader #deleteGroup button {
+            width: 100%;
+        }
+    
+        #rightSideHeader {
+            flex-direction: column;
+        }
+    
+        section#optionsSec article button {
+            width: 100%;
+            justify-content: center;
+        }
+    
+        section#codeSec p {
+            width: 100%;
+        }
+}

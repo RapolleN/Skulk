@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=-- External Links --=-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--=-- Internal Links --=-->
+    <link rel="stylesheet" href="../assets/css/common/commonStyle.css">
+    <link rel="stylesheet" href="../assets/css/ladingPageStyle.css">
+
+
+    <link rel="shortcut icon" href="../assets/images/ico/primary_ico.png" type="image/x-icon">
+
+    <title>Skulk - Fluxo inteligente, orientação em tempo real</title>
+</head>
+
+<body>
+    <nav>
+        <!--=-- Mobile menu bar --=-->
+        <div id="mobile_button">
+            <img src="../assets/images/ico/primary_ico.png" alt="Skulk ico." id="mobile_icon_img">
+            <button id="button">
+                <span class="mobile_button_span" id="span_1"></span>
+                <span class="mobile_button_span" id="span_2"></span>
+                <span class="mobile_button_span" id="span_3"></span>
+            </button>
+        </div>
+        <!--=-- Menu bar --=-->
+        <div id="menu_bar">
+            <!--=-- Icon --=-->
+            <div id="icon_div">
+                <img src="../assets/images/ico/primary_ico.png" alt="Skulk ico.">
+                <a href="#intro_section" style="text-decoration: none;">
+                    <p class="skulk">Skulk</p>
+                </a>
+            </div>
+            <!--=-- Menu links --=-->
+            <ul>
+                <li><a href="#prob_section" id="nav_button_1">Problemas</a></li>
+                <li><a href="#func_section" id="nav_button_2">Funcionalidades</a></li>
+            </ul>
+            <a href="./auth/subscribe.html" id="subscribe_button">
+                <button>Cadastrar-se</button>
+            </a>
+            <!--=-- Login button --=-->
+            <a href="./auth/login.html" id="login_button">
+                <button>Entrar</button>
+            </a>
+        </div>
+    </nav>
+
+    <main>
+        <!--=-- Introdução --=-->
+        <section id="intro_section">
+            <div>
+                <h1 class="title">Fluxo inteligente, <br><span style="color: var(--primary-orange);">TCC</span> em
+                    sincronia
+                </h1>
+                <p class="subtitle">Calendário compartilhado, versionamento de arquivos, chat com orientador e muito
+                    mais!
+                </p>
+            </div>
+            <img src="../assets/images/ladingPage/demo-desk.png" alt="Imagem introdutória." style="border-radius: 22px;"
+                id="introImg">
+        </section>
+
+        <!--=-- Problemas resolvidos --=-->
+        <section id="prob_section">
+            <h2 class="title">O problema que <span style="color: var(--primary-orange);">resolvemos</span></h2>
+            <p class="subtitle">Muitas instituições ainda usam planilhas e e-mails para controlar o fluxo de orientação.
+                Nós
+                mudamos
+                isso.</p>
+            <!--=-- Card --=-->
+            <div>
+                <article>
+                    <img src="../assets/images/ladingPage/clock.svg" alt="Icone de relógio.">
+                    <h3 class="secondary_title">Prazos perdidos</h3>
+                    <p class="paragraph">Alunos perdem datas de entregas parciais por falta de um sistema centralizado
+                        de
+                        lembretes.</p>
+                </article>
+                <article>
+                    <img src="../assets/images/ladingPage/doc.svg" alt="Icone de documento.">
+                    <h3 class="secondary_title">Versões desorganizadas</h3>
+                    <p class="paragraph">Orientadores ficam sobrecarregados com múltiplas versões do mesmo documento
+                        espalhadas por
+                        e-mail.</p>
+                </article>
+                <article>
+                    <img src="../assets/images/ladingPage/statistic.svg" alt="Icone de estatística.">
+                    <h3 class="secondary_title">Sem visibilidade</h3>
+                    <p class="paragraph">A instituição não tem dados em tempo real sobre o progresso dos projetos
+                        acadêmicos.</p>
+                </article>
+            </div>
+        </section>
+
+        <!--=-- Funcionalidades --=-->
+        <section id="func_section">
+            <h2 class="title">Como lhe <span style="color: var(--primary-orange);">ajudamos</span>?</h2>
+            <h3 class="subtitle">Título que se modifica conforme a imagem</h3>
+            <p class="paragraph">Texto explicando a funcionalidade, cujo modifica-se baseado em qual imagem está.</p>
+        </section>
+
+        <!--=-- Action call --=-->
+        <section id="ac_section">
+            <article>
+                <h2 class="title">Pronto para organizar seu <span style="color: var(--primary-orange);">TCC</span>?</h2>
+                <p class="subtitle">Junte-se a alunos e orientadores que já transformaram a forma de gerenciar projetos
+                    acadêmicos.</p>
+                <a href="./auth/subscribe.html"><button>Criar conta gratuita</button></a>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <!--=-- ICONE --=-->
+        <section>
+            <img src="../assets/images/ico/primary_ico.png" alt="Icone segundário.">
+            <p class="skulk" id="footer_text_ico">SKULK</p>
+        </section>
+        <!--=-- Direitos autorais --=-->
+        <section>
+            <p class="paragraph" id="copyright">© 2026 Skulk. Todos os direitos reservados.</p>
+        </section>
+    </footer>
+
+    <script src="../assets/js/ladingPageScript.js"></script>
+</body>
+
+</html>

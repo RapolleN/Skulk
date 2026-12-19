@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=-- External Links --=-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--=-- Internal Links --=-->
+    <link rel="stylesheet" href="../../assets/css/common/commonStyle.css">
+    <link rel="stylesheet" href="../../assets/css/auth/subscribeStyle.css">
+    <link rel="stylesheet" href="../../assets/css/common/messageBoxStyle.css">
+
+    <link rel="shortcut icon" href="../../assets/images/ico/primary_ico.png" type="image/x-icon">
+
+    <title>Crie sua conta Skulk!</title>
+</head>
+
+<body>
+    <main>
+        <img src="../../assets/images/ico/primary_ico.png" alt="Icone Skulk." id="ico">
+        <h1 class="title">Crie sua conta</h1>
+
+        <form action="" method="post">
+            <!--* -=- 1 section -=- *-->
+            <section id="user_section">
+                <label for="name" class="secondary_title">Nome completo</label>
+                <input type="text" name="name" id="name" class="general_text_input" placeholder="Seu nome" required>
+
+                <label for="email" class="secondary_title">E-mail</label>
+                <input type="email" name="email" id="email" class="general_text_input" placeholder="seu@email.com"
+                    required>
+
+                <label for="password" class="secondary_title">Senha</label>
+                <input type="password" name="password" id="password" class="general_text_input"
+                    placeholder="Mínimo 8 caracteres" required>
+
+                <label for="confirmPassword" class="secondary_title">Confirmar senha</label>
+                <input type="password" name="confirmPassword" id="confirmPassword" class="general_text_input"
+                    placeholder="Repita a senha" required>
+            </section>
+
+            <!--* -=- 2 section -=- *-->
+            <section id="account_type_section">
+                <h2 class="subtitle">Sua conta é referente à:</h2>
+
+                <!-- -=- Cards -=- -->
+                <article id="cards">
+                    <!-- Student card -->
+                    <button type="button" id="student" class="card card_image">
+                        <label class="secondary_title">Estudante</label>
+                    </button>
+
+                    <!-- Institute card -->
+                    <button type="button" id="institute" class="card card_image">
+                        <label class="secondary_title">Instituição</label>
+                    </button>
+
+                    <!-- Teacher card -->
+                    <button type="button" id="teacher" class="card card_image">
+                        <label class="secondary_title">Professor</label>
+                    </button>
+                </article>
+            </section>
+
+            <!--* -=- 3 section -=- *-->
+            <section id="specific_section">
+                <!-- For account type "Student" -->
+                <article id="student_article">
+                    <h2 class="subtitle">Estudante</h2>
+                    <label for="ra" class="secondary_title">Registro de Aluno (RA)</label>
+                    <input type="text" name="ra" id="ra" class="general_text_input">
+
+                    <label for="course" class="secondary_title">Curso em processo</label>
+                    <input type="text" name="course" id="course" class="general_text_input">
+
+                    <label for="student_institute_input" class="secondary_title">Instituição de Ensino</label>
+                    <div class="institute-autocomplete">
+                        <input type="text" id="student_institute_input" class="general_text_input" placeholder="Digite para buscar..." autocomplete="off">
+                        <input type="hidden" id="student_institute_id">
+                        <div id="student_institute_suggestions" class="suggestions-box" style="display: none;"></div>
+                    </div>
+
+                    <h2 class="secondary_title">Período</h2>
+                    <div class="period-row">
+                        <button type="button" class="secondary_title period" id="morning">Manhã</button>
+                        <button type="button" class="secondary_title period" id="afternoon">Tarde</button>
+                        <button type="button" class="secondary_title period" id="full_time">Integral</button>
+                        <button type="button" class="secondary_title period" id="night">Noite</button>
+                    </div>
+                </article>
+
+                <!-- For account type "Institute"-->
+                <article id="institute_article">
+                    <h2 class="subtitle">Instituição</h2>
+                    <label for="cnpj" class="secondary_title">CNPJ (apenas números)</label>
+                    <input type="text" name="cnpj" id="cnpj" class="general_text_input">
+
+                    <label for="unit_name" class="secondary_title">Nome da unidade de ensino</label>
+                    <input type="text" name="unit_name" id="unit_name" class="general_text_input">
+
+                    <label for="official_address" class="secondary_title">Endereço oficial da unidade</label>
+                    <input type="text" name="official_address" id="official_address" class="general_text_input">
+                </article>
+
+                <!-- For account type "Teacher" -->
+                <article id="teacher_article">
+                    <h2 class="subtitle">Professor</h2>
+                    <label for="registration" class="secondary_title">Registro de professor</label>
+                    <input type="text" name="registration" id="registration" class="general_text_input">
+
+                    <label for="area" class="secondary_title">Área em que exerce</label>
+                    <input type="text" name="area" id="area" class="general_text_input">
+
+                    <label for="teacher_institute_input" class="secondary_title">Instituição de Ensino</label>
+                    <div class="institute-autocomplete">
+                        <input type="text" id="teacher_institute_input" class="general_text_input" placeholder="Digite para buscar..." autocomplete="off">
+                        <input type="hidden" id="teacher_institute_id">
+                        <div id="teacher_institute_suggestions" class="suggestions-box" style="display: none;"></div>
+                    </div>
+                </article>
+            </section>
+
+            <div>
+                <button type="button" class="nav_button nav_button_disabled" id="return_button">Voltar</button>
+                <button type="button" class="nav_button" id="continue_button">Continuar</button>
+            </div>
+        </form>
+
+        <p class="paragraph">Já tem uma conta? <a href="./login.html">Entrar</a></p>
+    </main>
+
+    <notification-box id="notification-box"></notification-box>
+
+    <script type="module" src="../../assets/js/auth/subscribeScript.js" defer></script>
+</body>
+
+</html>

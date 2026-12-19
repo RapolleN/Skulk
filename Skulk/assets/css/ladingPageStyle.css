@@ -1,0 +1,732 @@
+/* ==========================================================
+   Base (apenas para evitar estouros de largura)
+   ========================================================== */
+:root {
+    /* Era 7.5vh: agora tem limite mínimo/máximo para não ficar minúsculo (celular deitado) nem gigante */
+    --nav-h: clamp(3.5rem, 7.5vh, 5rem);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+/*Desktop menu bar*/
+nav {
+    background-color: var(--bg-dark-blue);
+    width: 100%;
+    height: var(--nav-h);
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+#menu_bar {
+    width: 100%;
+    height: var(--nav-h);
+    position: fixed;
+    top: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+}
+
+#menu_bar div {
+    height: var(--nav-h);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0 4% 0 1%;
+}
+
+#menu_bar div img {
+    height: 90%;
+}
+
+#menu_bar div p {
+    cursor: pointer;
+}
+
+#menu_bar ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: clamp(1rem, 2vw, 2rem);
+    list-style: none;
+}
+
+#menu_bar ul li a {
+    text-decoration: none;
+    color: var(--nav-link-color-gray);
+    font-size: 110%;
+    transition: all 0.1s;
+    font-family: "Montserrat", sans-serif;
+    font-style: normal;
+}
+
+#menu_bar ul li a:hover {
+    color: white;
+    font-size: 111%;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#subscribe_button {
+    width: 100%;
+    height: 100%;
+    display: none;
+    justify-content: end;
+    align-items: center;
+    text-align: end;
+    padding-right: 4%;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#subscribe_button button {
+    width: 25%;
+    height: 65%;
+    min-width: 5.5rem;
+    border-radius: 14px;
+    border: none;
+    background-color: var(--secondary-orange);
+    color: var(--primary-white);
+    transition: all 0.3s;
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+}
+
+#subscribe_button button:hover {
+    background-color: var(--primary-orange);
+    font-weight: bold;
+}
+
+#login_button {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    text-align: end;
+    padding-right: 4%;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#login_button button {
+    width: 25%;
+    height: 65%;
+    min-width: 5.5rem;
+    border-radius: 14px;
+    border: none;
+    background-color: var(--primary-orange);
+    color: white;
+    transition: all 0.3s;
+    font-family: "Montserrat", sans-serif;
+    font-style: normal;
+}
+
+#login_button button:hover {
+    background-color: var(--secondary-orange);
+    font-weight: bold;
+}
+
+/*Menu mobile*/
+#mobile_button {
+    visibility: hidden;
+    position: fixed;
+}
+
+/*Menu Button Animation*/
+@keyframes span1_animation_open {
+    from {
+        transform: rotate(0deg);
+        top: 0rem;
+    }
+
+    to {
+        transform: rotate(45deg);
+        top: 0.68rem;
+    }
+}
+
+@keyframes span1_animation_close {
+    from {
+        transform: rotate(45deg);
+        top: 0.68rem;
+    }
+
+    to {
+        transform: rotate(0deg);
+        top: 0rem;
+    }
+}
+
+@keyframes span2_animation_open {
+    from {
+        opacity: 1;
+        width: 80%;
+    }
+
+    to {
+        opacity: 0;
+        width: 0%;
+    }
+}
+
+@keyframes span2_animation_close {
+    from {
+        opacity: 0;
+        width: 0%;
+    }
+
+    to {
+        opacity: 1;
+        width: 80%;
+    }
+}
+
+@keyframes span3_animation_open {
+    from {
+        transform: rotate(0deg);
+        bottom: 0rem;
+    }
+
+    to {
+        transform: rotate(-45deg);
+        bottom: 0.68rem;
+    }
+}
+
+@keyframes span3_animation_close {
+    from {
+        transform: rotate(-45deg);
+        bottom: 0.68rem;
+    }
+
+    to {
+        transform: rotate(0deg);
+        bottom: 0rem;
+    }
+}
+
+/*Menu Animation*/
+@keyframes menu_animation_open {
+    from {
+        top: -200vh;
+    }
+
+    to {
+        top: 0;
+    }
+}
+
+@keyframes menu_animation_close {
+    from {
+        top: 0;
+    }
+
+    to {
+        top: -200vh;
+    }
+}
+
+/*Intro*/
+#intro_section {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 2.5rem;
+}
+
+#intro_section div {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    /* 25rem a partir de 1920px; abaixo disso encolhe proporcionalmente */
+    margin: 0 clamp(0rem, 20.8vw, 25rem) 3rem 0;
+}
+
+#intro_section div h1 {
+    margin-left: clamp(0rem, 4.2vw, 5rem);
+}
+
+#intro_section div p {
+    width: 65%;
+    margin-left: clamp(0rem, 2.5vw, 3rem);
+}
+
+#intro_section img {
+    background-color: wheat;
+    width: 50%;
+    height: auto;
+}
+
+/*Problems section*/
+#prob_section {
+    background-color: var(--bg-dark-petroleum-blue);
+    width: 100%;
+    min-height: 100vh;
+    padding: 3rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#prob_section p {
+    margin: 1.5rem 0 1.5rem 0;
+    text-align: center;
+    width: 60%;
+}
+
+#prob_section div {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-direction: row;
+    gap: 2.1rem;
+    padding: 0rem clamp(1rem, 4vw, 4rem);
+    min-height: 35vh;
+    width: 100%;
+}
+
+#prob_section div article {
+    width: 50%;
+    padding: 1.25rem;
+    background-color: var(--bg-space-blue);
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    border: 1px solid transparent;
+    border-radius: 10%;
+    cursor: default;
+}
+
+#prob_section div article p {
+    width: 100%;
+    text-align: left;
+    margin-top: 0.5rem;
+}
+
+#prob_section div article img {
+    transition: 0.5s;
+    width: 3.5em;
+    height: 3.5em;
+    margin-bottom: 1rem;
+    background-color: #c2431520;
+    padding: 0.5rem;
+    border-radius: 20%;
+}
+
+#prob_section div article:hover {
+    border: 1px solid var(--primary-orange);
+    box-shadow: 0px 0px 30px #f952153d;
+}
+
+#prob_section div article:hover img {
+    background-color: #f952153d;
+}
+
+/*Functions section*/
+#func_section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 3rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#func_section h2 {
+    margin-bottom: 1rem;
+}
+
+#func_section h3 {
+    margin-bottom: 0.5rem;
+    text-align: center;
+    width: 70%;
+}
+
+#func_section p {
+    text-align: center;
+    width: 80%;
+    margin-bottom: 2rem;
+}
+
+#func_section img {
+    width: 70%;
+    height: 55vh;
+    object-fit: contain;
+    background-color: wheat;
+}
+
+/*Aciton call section*/
+#ac_section {
+    background-color: var(--bg-dark-petroleum-blue);
+    width: 100%;
+    min-height: 90vh;
+    padding: 3rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#ac_section article {
+    width: 80%;
+    min-height: 45vh;
+    background-color: var(--bg-gunmetal-blue);
+    border-radius: 2rem;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    padding: 2rem;
+    box-shadow: 0px 0px 30px #00000081;
+}
+
+#ac_section article p {
+    text-align: center;
+    width: 73%;
+    margin-bottom: 3rem;
+}
+
+#ac_section article a {
+    height: clamp(3.5rem, 9vh, 6rem);
+    width: 30%;
+    min-width: min(100%, 15rem);
+    margin: 0;
+}
+
+#ac_section article a button {
+    width: 100%;
+    height: 100%;
+    font-size: 135%;
+    font-family: "Montserrat", sans-serif;
+    background-color: var(--secondary-orange);
+    color: #ffffff;
+    font-style: normal;
+    border-radius: 14px;
+    border: none;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+#ac_section article a button:hover {
+    background-color: var(--primary-orange);
+    font-weight: bold;
+    box-shadow: 0px 0px 30px #FF69337a;
+}
+
+/*Footer section*/
+footer {
+    background-color: var(--bg-gunmetal-blue);
+    width: 100%;
+    min-height: 10vh;
+    padding: 0.5rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+}
+
+footer section {
+    width: 40%;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+footer section img {
+    width: auto;
+    height: clamp(3.5rem, 9vh, 6rem);
+}
+
+footer section #footer_text_ico {
+    font-size: 350%;
+}
+
+footer section p {
+    font-size: 100%;
+}
+
+/* ==========================================================
+   Tablet e celular (até 900px)
+   Antes só havia regras até 480px; agora cobre tablets também.
+   ========================================================== */
+@media (max-width: 900px) {
+
+    /*Nav Bar*/
+    #mobile_button {
+        visibility: visible;
+        height: var(--nav-h);
+        width: 100%;
+        padding: 0 6% 0 2%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        z-index: 1;
+    }
+
+    #mobile_button img {
+        height: 90%;
+    }
+
+    #mobile_button button {
+        height: 2rem;
+        width: 3rem;
+        border: none;
+        background-color: transparent;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        justify-items: center;
+        align-items: center;
+    }
+
+    .mobile_button_span {
+        background-color: #ffffff;
+        height: 21%;
+        width: 80%;
+        border: none;
+        border-radius: 25px;
+        position: relative;
+    }
+
+    .span1_open {
+        animation: span1_animation_open 0.3s forwards;
+    }
+
+    .span1_close {
+        animation: span1_animation_close 0.3s forwards;
+    }
+
+    .span2_open {
+        animation: span2_animation_open 0.3s forwards;
+    }
+
+    .span2_close {
+        animation: span2_animation_close 0.3s forwards;
+    }
+
+    .span3_open {
+        animation: span3_animation_open 0.3s forwards;
+    }
+
+    .span3_close {
+        animation: span3_animation_close 0.3s forwards;
+    }
+
+    .menu_open {
+        animation: menu_animation_open 0.3s forwards;
+    }
+
+    .menu_close {
+        animation: menu_animation_close 0.3s forwards;
+    }
+
+    nav {
+        position: fixed;
+        top: 0;
+    }
+
+    #menu_bar {
+        background-color: var(--bg-midnight-blue);
+        flex-direction: column-reverse;
+        height: 100vh;
+        height: 100dvh;
+        width: 100%;
+        top: -200vh;
+        z-index: 0;
+        grid-template-columns: repeat(1, 1fr);
+        /* logo | links | botões agrupados no rodapé do menu */
+        grid-template-rows: 1fr 1fr auto auto;
+        padding: 0 0 10% 0;
+        overflow-y: auto;
+    }
+
+    #menu_bar ul {
+        width: 100%;
+        height: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    #menu_bar ul li a {
+        width: 50vw;
+        min-width: 12rem;
+        height: 150%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: var(--nav-link-color-gray) solid 1px;
+        border-radius: 22px;
+    }
+
+    /* Botões do menu mobile: Cadastrar-se agora tem o mesmo tratamento do Entrar */
+    #subscribe_button,
+    #login_button {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: auto;
+        padding: 0;
+    }
+
+    #subscribe_button button,
+    #login_button button {
+        width: 50%;
+        min-width: 12rem;
+        height: 3rem;
+        margin-top: 1rem;
+    }
+
+    #subscribe_button button:hover {
+        box-shadow: 0px 0px 30px #FF69337a;
+    }
+
+    /*Introdution section*/
+    #intro_section {
+        justify-content: start;
+        padding-top: var(--nav-h);
+        align-items: center;
+    }
+
+    #intro_section div {
+        margin: 0 0 1rem 0;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #intro_section div h1 {
+        margin: 0;
+        font-size: clamp(2.5rem, 6vw, 3.5rem);
+    }
+
+    #intro_section div p {
+        width: 90%;
+        margin: 1rem 0 1rem 0;
+    }
+
+    #intro_section img {
+        width: 65%;
+        height: auto;
+    }
+
+    /*Prob section*/
+    #prob_section h2 {
+        font-size: clamp(2.5rem, 6vw, 3.5rem);
+        text-align: center;
+    }
+
+    #prob_section p {
+        width: 86%;
+        font-size: 1rem;
+    }
+
+    #prob_section div {
+        flex-direction: column;
+        align-items: center;
+        min-height: 0;
+        width: 100%;
+        margin: 0.5rem 0;
+        padding: 1rem;
+        gap: 1.5rem;
+    }
+
+    #prob_section div article {
+        width: 100%;
+    }
+
+    /*Functions section*/
+    #func_section {
+        min-height: 80vh;
+    }
+
+    #func_section h2 {
+        font-size: clamp(2.5rem, 6vw, 3.5rem);
+        text-align: center;
+    }
+
+    #func_section h3 {
+        font-size: 1.5rem;
+    }
+
+    #func_section p {
+        font-size: 1rem;
+    }
+
+    #func_section img {
+        width: 90%;
+        height: 40vh;
+    }
+
+    /*Action call section*/
+    #ac_section {
+        min-height: 80vh;
+    }
+
+    #ac_section article {
+        width: 95%;
+        min-height: 64vh;
+    }
+
+    #ac_section article h2 {
+        font-size: clamp(2.5rem, 6vw, 3.5rem);
+        text-align: center;
+    }
+
+    #ac_section article p {
+        font-size: clamp(1.1rem, 5vw, 1.5rem);
+        width: 90%;
+    }
+
+    #ac_section article a {
+        width: 95%;
+        height: 3.5rem;
+    }
+
+    /*Footer section*/
+    footer section {
+        width: 50%;
+    }
+
+    footer section img {
+        height: clamp(3rem, 8vh, 4.5rem);
+    }
+
+    footer section #footer_text_ico {
+        font-size: clamp(2.25rem, 8vw, 3.5rem);
+    }
+
+    footer section #copyright {
+        font-size: 105%;
+        text-align: center;
+        margin: 1.5rem;
+    }
+}

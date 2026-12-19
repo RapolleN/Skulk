@@ -1,0 +1,484 @@
+.subtitle {
+    width: auto !important;
+    padding: 0 !important;
+}
+
+.group {
+    width: 30%;
+    height: 13em;
+    background-color: var(--bg-dark-midnight-blue);
+    border-radius: 18px;
+}
+
+.groupLink {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 3em;
+    padding: 1em;
+    border-radius: 18px;
+    cursor: pointer;
+    margin-bottom: 1em;
+    text-decoration: none !important;
+}
+
+.group div {
+    height: 100%;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 0.5em;
+}
+
+.groupImage {
+    width: 7em;
+    height: 7em;
+    background-color: transparent;
+}
+
+input.generalTextInput {
+    width: 100%;
+    padding: 6px 8px;
+    font-size: 1rem;
+    color: var(--primary-white);
+    background-color: var(--overshadowed-light-gray);
+    border: 2px solid var(--overshadowed-light-gray);
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+input.generalTextInput:hover {
+    border: 2px solid var(--primary-white);
+    cursor: pointer;
+}
+
+input.generalTextInput:focus {
+    background-color: var(--overshadowed-blue);
+    color: var(--primary-text-color);
+    border-color: var(--primary-orange);
+    box-shadow: 0 0 0 4px var(--overshadowed-orange);
+}
+
+button.button {
+    background-color: var(--overshadowed-orange);
+    border-radius: 22px;
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s linear;
+}
+
+button.button:hover {
+    background-color: var(--primary-orange);
+    font-weight: bold;
+}
+
+main {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 2em;
+}
+
+menu#groupMenu {
+    width: 90%;
+    height: auto;
+    padding: 1em 2em 1em 2em;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+menu#groupMenu div {
+    width: 20%;
+}
+
+menu#groupMenu div#textDiv {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 1em;
+}
+
+section#groupResult {
+    background-color: var(--bg-abyssal-blue);
+    width: 90%;
+    min-height: 75vh;
+    height: auto + 1em;
+    border-radius: 22px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: start;
+    padding: 2em 1em;
+    margin-bottom: 2em;
+}
+
+#groupPanel {
+    background-color: var(--overshadowed-blue);
+    height: 100vh;
+    width: 94%;
+    display: none;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 2em;
+    padding: 10em 0 0 0;
+    position: fixed;
+    top: 0;
+    right: 0;
+}
+
+#option {
+    background-color: var(--bg-abyssal-blue);
+    width: 40%;
+    height: 5em;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+    border-radius: 22px;
+}
+
+#option button {
+    height: 70%;
+    width: 27%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 12px;
+    font-size: 1.3rem;
+    background-color: var(--overshadowed-light-gray);
+    color: var(--primary-white);
+    border-radius: 22px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s linear;
+}
+
+#option button:hover {
+    background-color: var(--primary-orange);
+    font-weight: bold;
+}
+
+.selected {
+    background-color: var(--overshadowed-orange) !important;
+}
+
+#enterDialog {
+    height: 40%;
+    min-width: 75%;
+    width: auto;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3em;
+    padding: 1em 2em;
+    border-radius: 28px;
+    border: none;
+    background-color: var(--bg-abyssal-blue);
+}
+
+#enterDialog div {
+    width: 90%;
+    height: 5em;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.8em;
+}
+
+.codeInp {
+    height: 4em;
+    width: 4em;
+    padding: 6px 8px;
+    font-size: 1.2rem;
+    text-align: center;
+    color: var(--primary-white);
+    font-weight: bold;
+    background-color: var(--overshadowed-light-gray);
+    border: 2px solid var(--overshadowed-light-gray);
+    border-radius: 22px;
+    outline: none;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    text-transform: uppercase;
+}
+
+.codeInp:hover {
+    border: 2px solid var(--primary-white);
+    cursor: pointer;
+}
+
+.codeInp:focus {
+    background-color: var(--overshadowed-blue);
+    color: var(--primary-text-color);
+    border-color: var(--primary-orange);
+    box-shadow: 0 0 0 4px var(--overshadowed-orange);
+}
+
+#enterDialog button {
+    height: 15%;
+    width: 15%;
+    font-size: 1.2rem;
+}
+
+#createDialog {
+    height: 62%;
+    width: 40%;
+    display: none;
+    flex-direction: column;
+    justify-content: start;
+    align-items: end;
+    gap: 2em;
+    padding: 1em 2em;
+    border-radius: 28px;
+    border: none;
+    background-color: var(--bg-abyssal-blue);
+}
+
+#createDialog div {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 0.5em;
+}
+
+#formationInp {
+    padding: 10px 14px;
+    font-size: 16px;
+    font-family: inherit;
+    border: 1px solid var(--primary-white);
+    border-radius: 8px;
+    outline: none;
+    background-color: var(--overshadowed-light-gray);
+    color: var(--primary-white);
+    width: 100%;
+    max-width: 300px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#formationInp:focus {
+    border-color: var(--primary-orange);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+#formationInp::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    padding: 4px;
+    filter: invert(0.4) sepia(1) saturate(5) hue-rotate(200deg);
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+#formationInp::-webkit-calendar-picker-indicator:hover {
+    background-color: #f1f5f9;
+}
+
+.inputLabel {
+    text-align: left;
+    font-style: normal;
+    color: var(--primary-text-color);
+    font-size: 1.4rem;
+}
+
+#createDialog button {
+    height: 20em;
+    width: 8em;
+}
+
+#exitBtn {
+    width: 3rem;
+    height: 3rem;
+    position: fixed;
+    top: 1.5rem;
+    right: 1.5rem;
+    background-color: transparent;
+    background-image: url(/assets/images/group/close.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 70%;
+    cursor: pointer;
+    border-radius: 50%;
+    border: none;
+    z-index: 1000;
+    transition: all 0.2s ease;
+}
+
+#exitBtn:hover {
+    background-color: var(--overshadowed-light-gray);
+    transform: scale(1.1);
+}
+
+#exitBtn:active {
+    transform: scale(0.95);
+}
+
+@media (max-width: 1275px) {
+    .group {
+        width: 48%;
+    }
+
+    .codeInp {
+        height: 3.5em;
+        width: 3.5em;
+    }
+
+    #enterDialog button {
+        height: 20%;
+        width: 25%;
+    }
+
+    #createDialog {
+        height: 65%;
+        width: 70%;
+    }
+}
+
+@media (max-width: 768px) {
+    .group {
+        width: 80%;
+    }
+
+    main {
+        min-height: 85vh;
+    }
+
+    section#groupResult {
+        min-height: 60vh;
+    }
+
+    #option button {
+        width: 35%;
+        height: 50%;
+    }
+
+    #groupPanel {
+        width: 100%;
+        height: 85vh;
+        position: fixed;
+        top: 15vh;
+        right: 0;
+        padding: 3em 0 0 0;
+    }
+
+    #exitBtn {
+        position: fixed;
+        top: 17vh;
+        right: 1.5rem;
+    }
+
+    #enterDialog {
+        height: 43%;
+        width: 90%;
+        gap: 2em;
+    }
+
+    #enterDialog div {
+        gap: 1em;
+    }
+
+    #enterDialog button {
+        height: 20%;
+        width: 35%;
+    }
+
+    #createDialog {
+        height: 75%;
+        width: 80%;
+        display: none;
+        flex-direction: column;
+        justify-content: start;
+        align-items: end;
+        gap: 2em;
+        padding: 1em 2em;
+        border-radius: 28px;
+        border: none;
+        background-color: var(--bg-abyssal-blue);
+    }
+}
+
+@media (max-width: 480px) {
+    .group {
+        width: 100%;
+    }
+
+    #groupPanel {
+        height: 85vh;
+        width: 100%;
+        display: none;
+        flex-direction: column;
+        justify-content: start;
+        align-items: center;
+        gap: 2em;
+        padding: 5em 0 0 0;
+        position: fixed;
+        top: 15vh;
+        right: 0;
+    }
+
+    #option {
+        width: 95%;
+        height: 4em;
+    }
+
+    #createDialog {
+        height: 75%;
+        width: 90%;
+    }
+
+    #enterDialog {
+        height: 45%;
+        width: 86%;
+    }
+
+    #enterDialog div {
+        width: 100%;
+        height: 10em;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 1em;
+    }
+
+    .codeInp {
+        height: 3em;
+        width: 3em;
+    }
+
+    #enterDialog button {
+        width: 50%;
+    }
+}

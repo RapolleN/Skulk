@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=-- External Links --=-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- CDN-hosted libraries for spreadsheets and Word documents -->
+    <script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+    <!--=-- Internal Links --=-->
+    <link rel="stylesheet" href="../assets/css/common/commonStyle.css">
+    <link rel="stylesheet" href="../assets/css/common/messageBoxStyle.css">
+    <link rel="stylesheet" href="../assets/css/fileStyle.css">
+
+    <link rel="shortcut icon" href="../assets/images/ico/primary_ico.png" type="image/x-icon">
+
+    <title>Arquivos - Skulk</title>
+</head>
+
+<body>
+    <nav></nav>
+
+    <!-- Menu -->
+    <menu id="filterMenu">
+        <h1 class="title">Grupos e Pessoas</h1>
+        <section id="userFilterSection" class="filterSection">
+            <select required id="filterSelect">
+                <option value="ALL" selected class="option">Todos</option> <!-- All files -->
+                <option value="GROUP" class="option">Grupos</option> <!-- All files ordened by groups -->
+                <option value="USER" class="option">Usuários</option> <!-- All files ordened by user -->
+            </select>
+            <input type="search" id="userSearchInpt" placeholder="Pesquisar...">
+        </section>
+
+        <hr>
+
+        <section class="responseSec" id="groupsAndUsersField"></section>
+    </menu>
+
+    <!-- Files -->
+    <aside id="fileAside">
+        <div id="upperSide">
+            <button id="returnToSearch"></button>
+            <span>
+                <h1 class="title">Arquivos</h1>
+            </span>
+        </div>
+
+        <section id="fileFilterSection" class="filterSection">
+            <div class="custom-file-upload">
+                <div>
+                    <label for="fileUploadInp" id="fileUploadBtnLabel" class="file-btn">Enviar arquivo</label>
+                    <button id="confirmUploadBtn" class="action-btn" style="display: none;">Enviar</button>
+                </div>
+                <span id="fileNameDisplay" class="file-name" style="display: none;"></span>
+                <input type="file" id="fileUploadInp" class="hidden-input"
+                    accept="video/*, image/*, text/plain, .txt, .xlsx, .xls, .ods, .csv, .odt, .docx, .pdf">
+            </div>
+            <input type="search" id="fileSearchInp" placeholder="Pesquisar arquivo...">
+        </section>
+
+        <section class="responseSec" id="filesResultField"></section>
+    </aside>
+
+    <!-- File Reader -->
+    <main>
+        <div id="viewer">
+        </div>
+    </main>
+
+    <!-- File Info -->
+    <aside id="infoAside"></aside>
+
+    <notification-box id="notification-box"></notification-box>
+
+    <script type="module" src="../assets/js/filesScript.js"></script>
+</body>
+
+</html>

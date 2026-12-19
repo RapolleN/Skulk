@@ -1,0 +1,408 @@
+.title {
+    font-size: 2.5rem !important;
+}
+
+.secondary_title {
+    font-size: 1.5rem !important;
+}
+
+.subtitle {
+    font-size: 1.2rem !important;
+    margin: 0 !important;
+    width: auto !important;
+}
+
+.paragraph {
+    width: auto !important;
+}
+
+/* Custom Classes*/
+body {
+    display: flex;
+    justify-content: center;
+}
+
+main {
+    width: 80%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 1em;
+}
+
+div#top {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+div span {
+    text-align: center;
+    width: 33%;
+    height: auto;
+}
+
+div#searchDiv {
+    width: 30%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5em;
+}
+
+div#searchDiv button#returnBtn {
+    width: 3em;
+    height: 3em;
+    border-radius: 50%;
+    border: none;
+    background: transparent;
+    background-image: url(../images/profile/return.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 90%;
+    cursor: pointer;
+    scale: 80%;
+    transition: all 0.3s;
+    flex-shrink: 0;
+}
+
+div#searchDiv button#returnBtn:hover {
+    scale: 100%;
+}
+
+div#searchDiv button#searchBtn {
+    width: 3em;
+    height: 3em;
+    border-radius: 50%;
+    border: none;
+    background: transparent;
+    background-image: url(../images/profile/search.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 90%;
+    cursor: pointer;
+    scale: 80%;
+    transition: all 0.3s;
+    flex-shrink: 0;
+}
+
+div#searchDiv button#searchBtn:hover {
+    scale: 100%;
+}
+
+div#searchDiv input#search {
+    color: var(--primary-white);
+    width: 100%;
+    flex-grow: 1;
+    height: 2.5em;
+    border-radius: 22px;
+    border: var(--primary-white) solid 1px;
+    background-color: transparent;
+    padding-left: 1em;
+    transition: all 0.3s;
+}
+
+div#searchDiv input#search:hover {
+    scale: 105%;
+}
+
+div#searchDiv input#search::placeholder {
+    color: var(--primary-white);
+}
+
+div#searchDiv input#search:focus {
+    border-color: var(--primary-orange);
+    box-shadow: 0 0 0 3px var(--overshadowed-orange);
+    outline: none;
+}
+
+div#searchDiv input#search::-webkit-search-decoration,
+div#searchDiv input#search::-webkit-search-cancel-button,
+div#searchDiv input#search::-webkit-search-results-button,
+div#searchDiv input#search::-webkit-search-results-decoration {
+  -webkit-appearance: none;
+}
+
+button#returnButton:hover {
+    background-image: url(../images/profile/return_hover.svg);
+}
+
+section#intro {
+    width: 100%;
+    height: 12vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    gap: 1em;
+    background-color: var(--bg-dark-petroleum-blue);
+    padding: 0em 2em;
+    border-radius: 22px;
+}
+
+section#intro div#imgDiv {
+    height: 4.5em;
+    width: 4.5em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+section#intro div#imgDiv img {
+    height: 100%;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+}
+
+section#intro div#textDiv {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 0.5em;
+}
+
+section#intro div#textDiv p {
+    width: auto;
+    height: auto;
+    font-size: 1rem;
+    padding: 0.2em 0.5em;
+    border-radius: 0.7em;
+    background-color: var(--overshadowed-orange);
+    font-weight: bold;
+}
+
+section#userField {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 1em;
+}
+
+.field {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    gap: 1em;
+    background-color: var(--bg-dark-petroleum-blue);
+    padding: 0em 2em;
+    border-radius: 22px;
+}
+
+.field div.fieldImg {
+    height: 3em;
+    width: 3em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.field div.fieldImg img {
+    height: 100%;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+}
+
+.field div.fieldText {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 0.5em;
+}
+
+section#edit {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: end;
+    align-items: center;
+    gap: 1em;
+}
+
+section#edit button {
+    width: 8%;
+    height: 3vh;
+    background-color: var(--secondary-orange);
+    color: white;
+    font-weight: bold;
+    border-radius: 22px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+section#edit button:hover {
+    background-color: var(--primary-orange);
+}
+
+.cancelBtn {
+    background-color: var(--primary-gray) !important;
+    color: var(--primary-white) !important;
+}
+
+.cancelBtn:hover {
+    background-color: var(--primary-orange) !important;
+}
+
+hr {
+    width: 90%;
+    height: 1px;
+    color: var(--primary-white);
+}
+
+section#userTypeField {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 1em;
+}
+
+.no_user {
+    color: var(--primary-white);
+}
+
+.editInput {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid var(--primary-white);
+    border-radius:11px;
+    font-size: 1rem;
+    font-family: inherit;
+    box-sizing: border-box;
+    background-color: transparent;
+    color: var(--primary-white);
+}
+
+.editInput:focus {
+    border-color: var(--primary-orange);
+    outline: none;
+}
+
+.editInput:hover {
+    border-color: var(--secondary-orange);
+}
+
+.institute-autocomplete {
+    position: relative;
+    width: 100%;
+}
+
+.suggestions-box {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    max-height: 10rem;
+    overflow-y: auto;
+    background-color: var(--bg-abyssal-blue);
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.suggestion-item {
+    padding: 0.75rem 1rem;
+    color: var(--primary-white);
+    cursor: pointer;
+}
+
+.suggestion-item:hover {
+    background-color: var(--overshadowed-light-gray);
+    color: var(--primary-orange);
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    body {
+        padding-bottom: 1em !important;
+    }
+
+    section#edit button {
+        width: 16%;
+        height: 4vh;
+    }
+
+    main div#top {
+        flex-direction: column-reverse;
+        width: 100%;
+        gap: 1.5em;
+    }
+
+    div#top span {
+        width: 100%;
+    }
+
+    div#searchDiv {
+        width: 100%;
+        max-width: 100%;
+        gap: 2em;
+    }
+}
+
+section#intro div#imgDiv {
+    position: relative;
+    height: 4.5em;
+    width: 4.5em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+button#deleteProfilePictureBtn {
+    display: none;
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    width: 1.6em;
+    height: 1.6em;
+    border-radius: 50%;
+    border: none;
+    background-color: #c81010;
+    background-image: url("/assets/images/profile/x.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 65%;
+    cursor: pointer;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    z-index: 10;
+}
+
+button#deleteProfilePictureBtn:hover {
+    transform: scale(1.15);
+    background-color: #d32f2f;
+}
+
+@media (max-width: 768px) {
+    button#deleteProfilePictureBtn {
+        width: 1.4em;
+        height: 1.4em;
+        top: -2px;
+        right: -2px;
+    }
+}

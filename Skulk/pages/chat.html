@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/common/commonStyle.css">
+    <link rel="stylesheet" href="../assets/css/common/messageBoxStyle.css">
+    <link rel="stylesheet" href="../assets/css/chatStyle.css">
+    <link rel="shortcut icon" href="../assets/images/ico/primary_ico.png" type="image/x-icon">
+
+    <title>Conversas - Skulk</title>
+</head>
+
+<body>
+    <nav></nav>
+
+    <main class="chat">
+        <aside class="chat-sidebar">
+            <div class="chat-search">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3" />
+                </svg>
+                <input type="text" id="searchConversation" placeholder="Buscar conversa..." autocomplete="off">
+            </div>
+
+            <div class="conversation-list" id="conversationList">
+                <!-- Gerado via JS -->
+            </div>
+        </aside>
+
+        <section class="chat-main">
+            <header class="chat-header" id="chatHeader" hidden>
+                <!-- Só aparece em telas pequenas -->
+                <button type="button" class="icon-btn back-btn" id="backToList" aria-label="Voltar para as conversas">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M19 12H5" />
+                        <path d="M12 19l-7-7 7-7" />
+                    </svg>
+                </button>
+                <div class="avatar" id="chatAvatar"></div>
+                <div class="chat-header-info">
+                    <h2 id="chatName"></h2>
+                    <p id="chatSubtitle"></p>
+                </div>
+            </header>
+
+            <div class="chat-messages" id="messages">
+                <p class="chat-placeholder">Selecione uma conversa para começar.</p>
+            </div>
+
+            <form class="chat-composer" id="composer" hidden>
+                <input type="text" id="messageInput" placeholder="Escreva uma mensagem..." autocomplete="off"
+                    maxlength="2000">
+                <button type="submit" class="send-btn" id="sendBtn" aria-label="Enviar">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 2L11 13" />
+                        <path d="M22 2l-7 20-4-9-9-4 20-7z" />
+                    </svg>
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <notification-box id="notification-box"></notification-box>
+
+    <script type="module" src="../assets/js/chatScript.js"></script>
+</body>
+
+</html>

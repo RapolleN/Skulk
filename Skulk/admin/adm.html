@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- External Links -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Internal Links -->
+    <link rel="stylesheet" href="../assets/css/common/commonStyle.css">
+    <link rel="stylesheet" href="../admin/adm.css">
+    <link rel="stylesheet" href="../assets/css/common/messageBoxStyle.css">
+
+    <link rel="shortcut icon" href="../../assets/images/ico/primary_ico.png" type="image/x-icon">
+
+    <title>Painel Administrativo - Skulk</title>
+</head>
+
+<body>
+    <main>
+        <img src="../assets/images/ico/primary_ico.png" alt="Icone Skulk." id="ico">
+        <h1 class="title">Painel do Administrador</h1>
+
+        <nav id="nav">
+            <div class="nav_div">
+                <button class="nav_button" id="create_button"></button>
+                <span class="nav_text subtitle">Create</span>
+            </div>
+
+            <div class="nav_div"><span class="not_actived"></span></div>
+            <div class="nav_div"><span class="not_actived"></span></div>
+            <div class="nav_div"><span class="not_actived"></span></div>
+            <div class="nav_div"><span class="not_actived"></span></div>
+            <div class="nav_div"><span class="not_actived"></span></div>
+            <div class="nav_div"><span class="not_actived"></span></div>
+        </nav>
+
+        <form id="form">
+            <p class="paragraph">Nenhum selecionado</p>
+        </form>
+
+        <!-- Result -->
+        <section id="resultSection"></section>
+    </main>
+
+    <notification-box id="notification-box"></notification-box>
+
+    <script type="module" src="../admin/adm.js" defer></script>
+</body>
+
+</html>

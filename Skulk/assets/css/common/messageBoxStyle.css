@@ -1,0 +1,128 @@
+/** Default Style **/
+.messageImg {
+    height: 5em;
+    width: 5em;
+}
+
+.messageTitle {
+    font-style: normal;
+    color: #ffffff;
+    font-size: 1.6rem;
+    padding-left: 0.4em;
+    width: 95%;
+    height: auto;
+    justify-content: start;
+}
+
+.messageText {
+    font-style: normal;
+    color: var(--secondary-gray);
+    font-size: 1.2rem;
+    padding-left: 0.4em;
+    width: 100%;
+    height: auto;
+    overflow-wrap: break-word;
+    text-align: start;
+    justify-content: start;
+    margin: 0;
+}
+
+.messageDiv {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    width: 65%;
+    height: 100%;
+    gap: 0.3rem;
+}
+
+.messageButton {
+    background-color: var(--overshadow-light-gray);
+    width: 3em;
+    height: 3em;
+    border-radius: 22px;
+    border: none;
+    font-size: 1rem;
+    color: white;
+    cursor: pointer;
+    background-image: url(/assets/images/common/messageBox/close.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 2.5em;
+}
+
+/** Colors for notifications **/
+.success {
+    color: var(--success-green);
+}
+
+.warning {
+    color: var(--warning-yellow);
+}
+
+.error {
+    color: var(--error-orange);
+}
+
+.internal-error {
+    color: var(--internal-error-red);
+}
+
+.info {
+    color: var(--info-blue);
+}
+
+@keyframes animation {
+    from {
+        right: 120%;
+    }
+
+    to {
+        right: 0;
+    }
+}
+
+@keyframes exit {
+    from {
+        right: 0;
+    }
+
+    to {
+        right: 120%;
+    }
+}
+
+.animation {
+    animation: animation 0.5s 1 linear;
+}
+
+.exit {
+    animation: exit 0.5s 1 linear;
+}
+
+@media (max-width: 768px) {
+    .messageImg {
+        height: 2.5em;
+        width: 2.5em;
+    }
+
+    .messageTitle {
+        font-size: 1.3rem;
+    }
+
+    .messageText {
+        font-size: 1.2rem;
+        font-weight: bold;
+    }
+
+    .messageDiv {
+        width: 55%;
+        height: 90%;
+    }
+
+    .messageButton {
+        width: 2em;
+        height: 2em;
+    }
+}

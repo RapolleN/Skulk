@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=-- External Links --=-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--=-- Internal Links --=-->
+    <link rel="stylesheet" href="../assets/css/common/commonStyle.css">
+    <link rel="stylesheet" href="../assets/css/common/messageBoxStyle.css">
+    <link rel="stylesheet" href="../assets/css/common/alertStyle.css">
+    <link rel="stylesheet" href="../assets//css/tccStyle.css">
+
+    <link rel="shortcut icon" href="../assets/images/ico/primary_ico.png" type="image/x-icon">
+
+    <title>TCC - Skulk</title>
+</head>
+
+<body>
+    <nav></nav>
+
+    <main>
+        <header>
+            <div id="leftSideHeader">
+                <img src="../assets/images/tcc/groupDefault.svg" alt="Group Picture" id="picture">
+                <article>
+                    <span>
+                        <h1 class="title" id="jsGroupName">${Nome do grupo}</h1>
+                        <p class="terciary_title" id="jsDescription">${Descrição do grupo}</p>
+                    </span>
+                    <div>
+                        <span>
+                            <img src="../assets/images/tcc/members-gray.svg" alt="Member ICO" class="terciary_title">
+                            <p class="terciary_title " id="jsMemberNum">${Membros}</p>
+                        </span>
+
+                        <span>
+                            <img src="../assets/images/tcc/leader-gray.svg" alt="Crown ICO" class="terciary_title">
+                            <p class="terciary_title" id="jsLeader">${Líder}</p>
+                        </span>
+
+                        <span>
+                            <img src="../assets/images/tcc/calendar-gray.svg" alt="Calender ICO" class="terciary_title">
+                            <p class="terciary_title" id="jsDate">${Data de conclusão}</p>
+                        </span>
+                    </div>
+                </article>
+            </div>
+
+            <article id="rightSideHeader">
+                <div id="editOptions">
+                    <!-- Only if the user is leader -->
+                    <button id="editBtn">
+                        <img src="../assets/images/tcc/edit.svg" alt="Pencil Ico">
+                        <p>Editar</p>
+                    </button>
+
+                    <button id="saveBtn">
+                        <img src="../assets/images/tcc/save.svg" alt="Save ico">
+                        <p>Save</p>
+                    </button>
+
+                    <button id="cancelBtn">
+                        <img src="../assets/images/tcc/cancel.svg" alt="Cancel ico">
+                        <p>Cancelar</p>
+                    </button>
+                </div>
+
+                <div id="deleteGroup">
+                    <button id="deleteBtn">
+                        <img src="../assets/images/tcc/delete.svg" alt="Delete group ico">
+                        <p>Deletar</p>
+                    </button>
+                </div>
+            </article>
+        </header>
+
+        <div id="firstBlock">
+            <section id="optionsSec">
+                <!-- Options -->
+                <span>
+                    <img src="../assets/images/tcc/atalho.svg" alt="Link ico">
+                    <h2 class="subtitle">Atalhos</h2>
+                </span>
+
+                <article>
+                    <button id="filesBtn">
+                        <img src="../assets/images/tcc/file.svg" alt="File ico">
+                        <p>Arquivos</p>
+                    </button>
+
+                    <button id="chatBtn">
+                        <img src="../assets/images/tcc/chat.svg" alt="Chat ico">
+                        <p>Conversar</p>
+                    </button>
+
+                    <button id="calendarBtn">
+                        <img src="../assets/images/tcc/calendar.svg" alt="Chat ico">
+                        <p>Calendário</p>
+                    </button>
+                </article>
+            </section>
+
+            <section id="codeSec">
+                <!-- Code -->
+                <span>
+                    <img src="../assets/images/tcc/invite.svg" alt="Invite ico">
+                    <h2 class="subtitle">Convidar</h2>
+                </span>
+
+                <p id="jsCode">XXXXXXXX <button title="Copiar código" id="copyBtn"></button></p>
+            </section>
+        </div>
+
+        <div id="secondBlock">
+            <section>
+                <!-- Group Tasks -->
+                <span>
+                    <img src="../assets/images/tcc/task.svg" alt="Task ico">
+                    <h2 class="subtitle">Tarefas do Grupo</h2>
+                </span>
+
+                <article class="addField">
+                    <input type="text" placeholder="Nova tarefa..." id="taskInp">
+                    <button title="Adicionar tarefa" id="addTask"></button>
+                </article>
+
+                <article id="taskField"></article>
+            </section>
+
+            <section>
+                <!-- Message board -->
+                <span>
+                    <img src="../assets/images/tcc/board.svg" alt="Message Board ico">
+                    <h2 class="subtitle">Mural de recados</h2>
+                </span>
+
+                <article class="addField">
+                    <input type="text" placeholder="Nova tarefa..." id="noteInp">
+                    <button title="Adicionar recado" id="addNote"></button>
+                </article>
+
+                <article id="messages"></article>
+            </section>
+        </div>
+
+        <section id="memberSec">
+            <!-- Members -->
+            <article>
+                <span>
+                    <img src="../assets/images/tcc/members.svg" alt="Member ico">
+                    <h2 class="subtitle">Membros</h2>
+                </span>
+
+                <div id="members">
+                    <div class="usr">
+                        <div class="usrProfile">
+                            <img src="../assets/images/profile/default_profile.svg" alt="User Picture">
+                            <p class="paragraph">${nome}</p>
+                        </div>
+
+                        <div class="usrAction">
+                            <span class="leaderTag" title="Líder do grupo"></span>
+                            <button title="Conversa privada" class="chatBtn"></button>
+                            <button title="remover membro" class="removeBtn"></button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <section id="colorSec">
+        <span id="YELLOW" class="colors"></span>
+        <span id="BLUE" class="colors"></span>
+        <span id="RED" class="colors"></span>
+        <span id="GREEN" class="colors"></span>
+        <span id="PINK" class="colors"></span>
+        <span id="WHITE" class="colors"></span>
+        <span id="ORANGE" class="colors"></span>
+    </section>
+
+    <notification-box id="notification-box"></notification-box>
+
+    <script type="module" src="../assets/js/tccScript.js"></script>
+</body>
+
+</html>

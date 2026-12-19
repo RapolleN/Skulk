@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- External Links -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Internal Links -->
+    <link rel="stylesheet" href="../../assets/css/common/commonStyle.css">
+    <link rel="stylesheet" href="../login/admLoginStyle.css">
+    <link rel="stylesheet" href="../../assets/css/common/messageBoxStyle.css">
+
+    <link rel="shortcut icon" href="../../assets/images/ico/primary_ico.png" type="image/x-icon">
+
+    <title>Painel Administrativo - Skulk</title>
+</head>
+
+<body>
+    <main>
+        <img src="../../assets/images/ico/primary_ico.png" alt="Icone Skulk." id="ico">
+        <h1 class="title">Login Adiministrador</h1>
+
+        <form id="login_form" action="javascript:void(0);">
+            <label for="email" class="secondary_title">E-mail</label>
+            <input type="email" name="e-mail" id="email" placeholder="seu@email.com" required>
+
+            <label for="password" class="secondary_title">Senha</label>
+            <input type="password" name="password" id="password" placeholder="********" required>
+
+            <div>
+                <button type="submit" id="login_button">Entrar</button>
+            </div>
+        </form>
+    </main>
+
+    <notification-box id="notification-box"></notification-box>
+
+    <button style="height: 5em; width: 5em;" id="js"></button>
+
+    <script type="module" src="../login/admLoginScript.js" defer></script>
+</body>
+
+</html>
